@@ -6,7 +6,7 @@ Visual design philosophy and considerations for WorldSim's art style, camera sys
 
 ## Documents
 
-### [Visual Design Rant](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/Visual_Design/Visual_Design_Rant)
+### [Visual Design Rant](/SavageVictor/WorldSim-Docs/wiki/Visual-Design-Rant)
 
 Exploration of visual design directions including:
 - Camera angles and perspectives (isometric vs. top-down)

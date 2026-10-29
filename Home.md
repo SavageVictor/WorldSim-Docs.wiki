@@ -14,45 +14,45 @@ A complex world simulation featuring emergent AI behavior, dynamic economies, an
 The AI systems define how NPCs think, feel, and interact with each other and the world.
 
 **Core Systems (MVP):**
-- [Executive Summary](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/Core/01_Executive_Summary) - Philosophy & priorities
-- [NPC Tiering](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/Core/02_NPC_Tiering) - 90/9/1 distribution
-- [Personality System](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/Core/03_Personality) - 7 traits driving behavior
-- [Relationships](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/Core/04_Relationships) - Multi-dimensional bonds
-- [Factions](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/Core/05_Factions) - Group dynamics
-- [Occupations](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/Core/06_Occupations) - Dynamic careers
-- [Needs & Goals](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/Core/07_Needs_Goals) - Maslow hierarchy
-- [More...](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/index)
+- [Executive Summary](/SavageVictor/WorldSim-Docs/wiki/AI-Core-01-Executive-Summary) - Philosophy & priorities
+- [NPC Tiering](/SavageVictor/WorldSim-Docs/wiki/AI-Core-02-NPC-Tiering-System) - 90/9/1 distribution
+- [Personality System](/SavageVictor/WorldSim-Docs/wiki/AI-Core-03-Personality-System) - 7 traits driving behavior
+- [Relationships](/SavageVictor/WorldSim-Docs/wiki/AI-Core-04-Relationship-System) - Multi-dimensional bonds
+- [Factions](/SavageVictor/WorldSim-Docs/wiki/AI-Core-05-Faction-System) - Group dynamics
+- [Occupations](/SavageVictor/WorldSim-Docs/wiki/AI-Core-06-Occupation-System) - Dynamic careers
+- [Needs & Goals](/SavageVictor/WorldSim-Docs/wiki/AI-Core-07-Need-&-Goal-System) - Maslow hierarchy
+- [More...](/SavageVictor/WorldSim-Docs/wiki/AI-Systems)
 
 **Enhancements (Post-MVP):**
-- [Promotion System](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/Enhancements/02_Promotion_System) - Tier advancement
-- [Future Systems](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/Enhancements/03_Future_Systems) - Religion, combat, etc.
-- [More...](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/index)
+- [Promotion System](/SavageVictor/WorldSim-Docs/wiki/AI-Enh-02-Promotion-System) - Tier advancement
+- [Future Systems](/SavageVictor/WorldSim-Docs/wiki/AI-Enh-03-Future-Systems-Integration) - Religion, combat, etc.
+- [More...](/SavageVictor/WorldSim-Docs/wiki/AI-Systems)
 
 ### Economic Systems
 
 The economic systems create realistic trade, production, and resource flow dynamics.
 
 **Core Systems (MVP):**
-- [Core Philosophy](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/Economic_Systems/Core/01_Core_Philosophy) - Observable, physical, emergent
-- [Resource Systems](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/Economic_Systems/Core/02_Resource_Systems) - Categories & inventory
-- [Production](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/Economic_Systems/Core/03_Production_Systems) - Extraction & crafting
-- [Trade & Commerce](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/Economic_Systems/Core/04_Trade_Commerce) - Networks & discovery
-- [Markets](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/Economic_Systems/Core/05_Market_Systems) - Physical locations
-- [More...](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/Economic_Systems/index)
+- [Core Philosophy](/SavageVictor/WorldSim-Docs/wiki/Econ-Core-01-Core-Philosophy) - Observable, physical, emergent
+- [Resource Systems](/SavageVictor/WorldSim-Docs/wiki/Econ-Core-02-Resource-Systems) - Categories & inventory
+- [Production](/SavageVictor/WorldSim-Docs/wiki/Econ-Core-03-Production-Systems) - Extraction & crafting
+- [Trade & Commerce](/SavageVictor/WorldSim-Docs/wiki/Econ-Core-04-Trade-&-Commerce) - Networks & discovery
+- [Markets](/SavageVictor/WorldSim-Docs/wiki/Econ-Core-05-Market-Systems) - Physical locations
+- [More...](/SavageVictor/WorldSim-Docs/wiki/Econ)
 
 **Enhancements (Post-MVP):**
-- [Tier 1](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/Economic_Systems/Enhancements/02_Tier1_Enhancements) - Dynamic pricing, negotiation
-- [Tier 2](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/Economic_Systems/Enhancements/03_Tier2_Enhancements) - Barter, reputation
-- [More...](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/Economic_Systems/index)
+- [Tier 1](/SavageVictor/WorldSim-Docs/wiki/Econ-Enh-02-Tier-1-Enhancements) - Dynamic pricing, negotiation
+- [Tier 2](/SavageVictor/WorldSim-Docs/wiki/Econ-Enh-03-Tier-2-Enhancements) - Barter, reputation
+- [More...](/SavageVictor/WorldSim-Docs/wiki/Econ)
 
 ### Visual Design
 
-- [**Visual Design**](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/Visual_Design/Visual_Design_Rant) - Art style and camera perspective
+- [**Visual Design**](/SavageVictor/WorldSim-Docs/wiki/Visual-Design-Rant) - Art style and camera perspective
 
 ### Demo II
 
-- [**Demo II**](/SavageVictor/WorldSim-Docs/wiki/Demo_II/index) - Design meeting transcripts and the next steps derived from them
-- [**Next Steps**](/SavageVictor/WorldSim-Docs/wiki/Demo_II/Next_Steps) - Decisions, workstreams, open questions and risks
+- [**Demo II**](/SavageVictor/WorldSim-Docs/wiki/Demo) - Design meeting transcripts and the next steps derived from them
+- [**Next Steps**](/SavageVictor/WorldSim-Docs/wiki/Demo-Next-Steps) - Decisions, workstreams, open questions and risks
 
 ---
 
@@ -60,21 +60,21 @@ The economic systems create realistic trade, production, and resource flow dynam
 
 ### For Developers
 
-1. Start with [AI Systems - Core](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/index) to understand foundational behavior systems
-2. Review [Economic Systems - Core](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/Economic_Systems/index) for economic integration
+1. Start with [AI Systems - Core](/SavageVictor/WorldSim-Docs/wiki/AI-Systems) to understand foundational behavior systems
+2. Review [Economic Systems - Core](/SavageVictor/WorldSim-Docs/wiki/Econ) for economic integration
 3. See enhancement documents for post-MVP features
 
 ### For Designers
 
-1. Read the **Design Rationale** sections ([AI](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/Core/13_Design_Rationale) | [Economy](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/Economic_Systems/Core/01_Core_Philosophy))
+1. Read the **Design Rationale** sections ([AI](/SavageVictor/WorldSim-Docs/wiki/AI-Core-13-Design-Rationale) | [Economy](/SavageVictor/WorldSim-Docs/wiki/Econ-Core-01-Core-Philosophy))
 2. Review **Emergence Pattern Examples** in appendices
 3. Check **Success Metrics** to understand goals
 
 ### For Game Masters / Players
 
-1. Explore **Personality Behavior Examples** ([link](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/Core/14_Appendices)) to understand NPC types
-2. Study **Faction Dynamics** ([link](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/Core/05_Factions)) to grasp political systems
-3. Learn **Occupation Emergence** ([link](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/Core/06_Occupations)) to see career paths
+1. Explore **Personality Behavior Examples** ([link](/SavageVictor/WorldSim-Docs/wiki/AI-Core-14-Appendices)) to understand NPC types
+2. Study **Faction Dynamics** ([link](/SavageVictor/WorldSim-Docs/wiki/AI-Core-05-Faction-System)) to grasp political systems
+3. Learn **Occupation Emergence** ([link](/SavageVictor/WorldSim-Docs/wiki/AI-Core-06-Occupation-System)) to see career paths
 
 ---
 

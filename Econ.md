@@ -48,23 +48,23 @@ Economy arises from individual NPC production, consumption, and trade decisions.
 ## Quick Links
 
 ### Core Systems
-- [Core Philosophy](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/Economic_Systems/Core/01_Core_Philosophy)
-- [Resource Systems](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/Economic_Systems/Core/02_Resource_Systems)
-- [Production Systems](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/Economic_Systems/Core/03_Production_Systems)
-- [Trade & Commerce](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/Economic_Systems/Core/04_Trade_Commerce)
-- [Market Systems](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/Economic_Systems/Core/05_Market_Systems)
-- [Currency & Value](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/Economic_Systems/Core/06_Currency_Value)
-- [System Integration](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/Economic_Systems/Core/07_System_Integration)
-- [Implementation Plan](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/Economic_Systems/Core/08_Implementation_Plan)
-- [Appendices](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/Economic_Systems/Core/09_Appendices)
+- [Core Philosophy](/SavageVictor/WorldSim-Docs/wiki/Econ-Core-01-Core-Philosophy)
+- [Resource Systems](/SavageVictor/WorldSim-Docs/wiki/Econ-Core-02-Resource-Systems)
+- [Production Systems](/SavageVictor/WorldSim-Docs/wiki/Econ-Core-03-Production-Systems)
+- [Trade & Commerce](/SavageVictor/WorldSim-Docs/wiki/Econ-Core-04-Trade-&-Commerce)
+- [Market Systems](/SavageVictor/WorldSim-Docs/wiki/Econ-Core-05-Market-Systems)
+- [Currency & Value](/SavageVictor/WorldSim-Docs/wiki/Econ-Core-06-Currency-&-Value)
+- [System Integration](/SavageVictor/WorldSim-Docs/wiki/Econ-Core-07-System-Integration)
+- [Implementation Plan](/SavageVictor/WorldSim-Docs/wiki/Econ-Core-08-Implementation-Plan)
+- [Appendices](/SavageVictor/WorldSim-Docs/wiki/Econ-Core-09-Appendices)
 
 ### Enhancements
-- [Overview](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/Economic_Systems/Enhancements/01_Overview)
-- [Tier 1 Enhancements](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/Economic_Systems/Enhancements/02_Tier1_Enhancements)
-- [Tier 2 Enhancements](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/Economic_Systems/Enhancements/03_Tier2_Enhancements)
-- [Tier 3 Enhancements](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/Economic_Systems/Enhancements/04_Tier3_Enhancements)
-- [Implementation Guidance](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/Economic_Systems/Enhancements/05_Implementation_Guidance)
-- [Appendices](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/Economic_Systems/Enhancements/06_Appendices)
+- [Overview](/SavageVictor/WorldSim-Docs/wiki/Econ-Enh-01-Overview)
+- [Tier 1 Enhancements](/SavageVictor/WorldSim-Docs/wiki/Econ-Enh-02-Tier-1-Enhancements)
+- [Tier 2 Enhancements](/SavageVictor/WorldSim-Docs/wiki/Econ-Enh-03-Tier-2-Enhancements)
+- [Tier 3 Enhancements](/SavageVictor/WorldSim-Docs/wiki/Econ-Enh-04-Tier-3-Enhancements)
+- [Implementation Guidance](/SavageVictor/WorldSim-Docs/wiki/Econ-Enh-05-Implementation-Guidance)
+- [Appendices](/SavageVictor/WorldSim-Docs/wiki/Econ-Enh-06-Appendices)
 
 ---
 

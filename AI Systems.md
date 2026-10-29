@@ -56,27 +56,27 @@ Individual decisions create civilization-level changes.
 ## Quick Links
 
 ### Core Systems
-- [Executive Summary](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/Core/01_Executive_Summary)
-- [NPC Tiering System](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/Core/02_NPC_Tiering)
-- [Personality System](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/Core/03_Personality)
-- [Relationship System](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/Core/04_Relationships)
-- [Faction System](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/Core/05_Factions)
-- [Occupation System](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/Core/06_Occupations)
-- [Need & Goal System](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/Core/07_Needs_Goals)
-- [Interaction System](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/Core/08_Interactions)
-- [Memory & Learning](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/Core/09_Memory_Learning)
-- [Reputation & Gossip](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/Core/10_Reputation_Gossip)
-- [Conflict Resolution](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/Core/11_Conflict_Resolution)
-- [Civilization Dynamics](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/Core/12_Civilization_Dynamics)
-- [Design Rationale](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/Core/13_Design_Rationale)
-- [Appendices](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/Core/14_Appendices)
+- [Executive Summary](/SavageVictor/WorldSim-Docs/wiki/AI-Core-01-Executive-Summary)
+- [NPC Tiering System](/SavageVictor/WorldSim-Docs/wiki/AI-Core-02-NPC-Tiering-System)
+- [Personality System](/SavageVictor/WorldSim-Docs/wiki/AI-Core-03-Personality-System)
+- [Relationship System](/SavageVictor/WorldSim-Docs/wiki/AI-Core-04-Relationship-System)
+- [Faction System](/SavageVictor/WorldSim-Docs/wiki/AI-Core-05-Faction-System)
+- [Occupation System](/SavageVictor/WorldSim-Docs/wiki/AI-Core-06-Occupation-System)
+- [Need & Goal System](/SavageVictor/WorldSim-Docs/wiki/AI-Core-07-Need-&-Goal-System)
+- [Interaction System](/SavageVictor/WorldSim-Docs/wiki/AI-Core-08-Interaction-System)
+- [Memory & Learning](/SavageVictor/WorldSim-Docs/wiki/AI-Core-09-Memory-&-Learning-System)
+- [Reputation & Gossip](/SavageVictor/WorldSim-Docs/wiki/AI-Core-10-Reputation-&-Gossip-System)
+- [Conflict Resolution](/SavageVictor/WorldSim-Docs/wiki/AI-Core-11-Conflict-Resolution-System)
+- [Civilization Dynamics](/SavageVictor/WorldSim-Docs/wiki/AI-Core-12-Civilization-Level-Dynamics)
+- [Design Rationale](/SavageVictor/WorldSim-Docs/wiki/AI-Core-13-Design-Rationale)
+- [Appendices](/SavageVictor/WorldSim-Docs/wiki/AI-Core-14-Appendices)
 
 ### Enhancements
-- [Overview](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/Enhancements/01_Overview)
-- [Promotion System](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/Enhancements/02_Promotion_System)
-- [Future Systems Integration](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/Enhancements/03_Future_Systems)
-- [Enhancement Features](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/Enhancements/04_Enhancement_Features)
-- [Appendices](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/Enhancements/05_Appendices)
+- [Overview](/SavageVictor/WorldSim-Docs/wiki/AI-Enh-01-Overview)
+- [Promotion System](/SavageVictor/WorldSim-Docs/wiki/AI-Enh-02-Promotion-System)
+- [Future Systems Integration](/SavageVictor/WorldSim-Docs/wiki/AI-Enh-03-Future-Systems-Integration)
+- [Enhancement Features](/SavageVictor/WorldSim-Docs/wiki/AI-Enh-04-Enhancement-Features)
+- [Appendices](/SavageVictor/WorldSim-Docs/wiki/AI-Enh-05-Appendices)
 
 ---
 

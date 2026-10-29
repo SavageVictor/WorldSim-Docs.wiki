@@ -1,8 +1,8 @@
 # Next Steps
 
-Derived from [WorldSim design meeting — 13 Oct 2026](/SavageVictor/WorldSim-Docs/wiki/Demo_II/Transcripts/2026-10-13-WorldSim-Design-Meeting).
+Derived from [WorldSim design meeting — 13 Oct 2026](/SavageVictor/WorldSim-Docs/wiki/Demo-Transcripts-Design-Meeting-13-Oct-2026).
 
-Scope: what was **decided**, what to **build next**, what is **still open**, and which existing documents need to change as a result. This is a working checklist, not a specification — specs stay in [Documentation](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/index).
+Scope: what was **decided**, what to **build next**, what is **still open**, and which existing documents need to change as a result. This is a working checklist, not a specification — specs stay in [Documentation](/SavageVictor/WorldSim-Docs/wiki/Documentation).
 
 ---
 
@@ -129,19 +129,19 @@ Carried over verbatim from the meeting, grouped and sequenced:
 
 ## 6. Impact on existing documentation
 
-Changes to fold into [Documentation](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/index) once implemented:
+Changes to fold into [Documentation](/SavageVictor/WorldSim-Docs/wiki/Documentation) once implemented:
 
 | Existing doc | Change |
 |--------------|--------|
-| [Market Systems](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/Economic_Systems/Core/05_Market_Systems) | Currently describes markets as **physical designated locations** (village/town/city square, weekly fairs). Needs reconciling with D2/D3 — decentralised workplace selling plus multi-level reachability. |
-| [Currency & Value](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/Economic_Systems/Core/06_Currency_Value) | Add the two-tier pricing model (city trend price + local seller price) and travel cost as a price component. |
-| [Occupation System](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/Core/06_Occupations) | Its supply/demand section overlaps W1; profession change should now emerge from skills + ambition (W5) rather than being placeholder-only. |
-| [Needs & Goals](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/Core/07_Needs_Goals) | Add the multi-layer goal tiers: daily desires → personal goals → city goal pool → agent life goals and achievements. |
-| [Trade & Commerce](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/Economic_Systems/Core/04_Trade_Commerce) | Align trade networks with workplace-based selling and travel-cost pricing. |
-| [Resource Systems](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/Economic_Systems/Core/02_Resource_Systems) | Add the recycling / item-return loop intended for long simulations. |
-| [Reputation & Gossip](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/Core/10_Reputation_Gossip) | Mark as postponed (D15) — the design exists but is not yet trusted. |
-| [Relationships](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/AI_Systems/Core/04_Relationships) | Link families and social-interaction needs to the in-progress social system (D16). |
-| [Implementation Plan](/SavageVictor/WorldSim-Docs/wiki/High_Level_Overview/Economic_Systems/Core/08_Implementation_Plan) | Reconcile its phase list with the workstreams above. |
+| [Market Systems](/SavageVictor/WorldSim-Docs/wiki/Econ-Core-05-Market-Systems) | Currently describes markets as **physical designated locations** (village/town/city square, weekly fairs). Needs reconciling with D2/D3 — decentralised workplace selling plus multi-level reachability. |
+| [Currency & Value](/SavageVictor/WorldSim-Docs/wiki/Econ-Core-06-Currency-&-Value) | Add the two-tier pricing model (city trend price + local seller price) and travel cost as a price component. |
+| [Occupation System](/SavageVictor/WorldSim-Docs/wiki/AI-Core-06-Occupation-System) | Its supply/demand section overlaps W1; profession change should now emerge from skills + ambition (W5) rather than being placeholder-only. |
+| [Needs & Goals](/SavageVictor/WorldSim-Docs/wiki/AI-Core-07-Need-&-Goal-System) | Add the multi-layer goal tiers: daily desires → personal goals → city goal pool → agent life goals and achievements. |
+| [Trade & Commerce](/SavageVictor/WorldSim-Docs/wiki/Econ-Core-04-Trade-&-Commerce) | Align trade networks with workplace-based selling and travel-cost pricing. |
+| [Resource Systems](/SavageVictor/WorldSim-Docs/wiki/Econ-Core-02-Resource-Systems) | Add the recycling / item-return loop intended for long simulations. |
+| [Reputation & Gossip](/SavageVictor/WorldSim-Docs/wiki/AI-Core-10-Reputation-&-Gossip-System) | Mark as postponed (D15) — the design exists but is not yet trusted. |
+| [Relationships](/SavageVictor/WorldSim-Docs/wiki/AI-Core-04-Relationship-System) | Link families and social-interaction needs to the in-progress social system (D16). |
+| [Implementation Plan](/SavageVictor/WorldSim-Docs/wiki/Econ-Core-08-Implementation-Plan) | Reconcile its phase list with the workstreams above. |
 
 ---
 
@@ -156,4 +156,4 @@ Changes to fold into [Documentation](/SavageVictor/WorldSim-Docs/wiki/High_Level
 
 ---
 
-*Source: [WorldSim design meeting — 13 Oct 2026](/SavageVictor/WorldSim-Docs/wiki/Demo_II/Transcripts/2026-10-13-WorldSim-Design-Meeting)*
+*Source: [WorldSim design meeting — 13 Oct 2026](/SavageVictor/WorldSim-Docs/wiki/Demo-Transcripts-Design-Meeting-13-Oct-2026)*

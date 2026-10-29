@@ -12,11 +12,11 @@ Each transcript ships both the verbatim original and an English translation. Bot
 
 | Date | Transcript | Summary |
 |------|-----------|---------|
-| 2026-10-13 | [WorldSim design meeting — 13 Oct 2026](/SavageVictor/WorldSim-Docs/wiki/Demo_II/Transcripts/2026-10-13-WorldSim-Design-Meeting) | Economy model, decentralised selling and two-tier pricing, starting capital, children/learning, multi-layer goals, skills and ambition, city planning and construction, resources, housing and families |
+| 2026-10-13 | [WorldSim design meeting — 13 Oct 2026](/SavageVictor/WorldSim-Docs/wiki/Demo-Transcripts-Design-Meeting-13-Oct-2026) | Economy model, decentralised selling and two-tier pricing, starting capital, children/learning, multi-layer goals, skills and ambition, city planning and construction, resources, housing and families |
 
 ---
 
 ## Related
 
-- [Next Steps](/SavageVictor/WorldSim-Docs/wiki/Demo_II/Next_Steps) — decisions and workstreams extracted from these meetings
-- [Demo II overview](/SavageVictor/WorldSim-Docs/wiki/Demo_II/index)
+- [Next Steps](/SavageVictor/WorldSim-Docs/wiki/Demo-Next-Steps) — decisions and workstreams extracted from these meetings
+- [Demo II overview](/SavageVictor/WorldSim-Docs/wiki/Demo)
