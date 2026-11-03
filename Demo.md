@@ -20,6 +20,7 @@ This section is **working material**, not the frozen specification. Once a topic
 | Date | Meeting | Topics |
 |------|---------|--------|
 | 2026-10-13 | [WorldSim design meeting — 13 Oct 2026](/SavageVictor/WorldSim-Docs/wiki/Demo-Transcripts-Design-Meeting-13-Oct-2026) | Economy model, two-tier pricing, starting capital, agent goals, city planning, resources, families |
+| 2026-10-18 | [WorldSim design meeting — 18 Oct 2026](/SavageVictor/WorldSim-Docs/wiki/Demo-Transcripts-Design-Meeting-18-Oct-2026) | Demo scope, production lines, crafting, GOAP and dynamic priorities, skills and traits, Town Hall economy, family plots, families and social structure, player experience |
 
 ---
 

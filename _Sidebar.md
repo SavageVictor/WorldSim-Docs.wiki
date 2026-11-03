@@ -5,6 +5,7 @@
   - [Next Steps](/SavageVictor/WorldSim-Docs/wiki/Demo-Next-Steps)
   - [Transcripts](/SavageVictor/WorldSim-Docs/wiki/Demo-Transcripts)
     - [Design Meeting — 13 Oct 2026](/SavageVictor/WorldSim-Docs/wiki/Demo-Transcripts-Design-Meeting-13-Oct-2026)
+    - [Design Meeting — 18 Oct 2026](/SavageVictor/WorldSim-Docs/wiki/Demo-Transcripts-Design-Meeting-18-Oct-2026)
 - [Documentation](/SavageVictor/WorldSim-Docs/wiki/Documentation)
   - [Player Interaction Design](/SavageVictor/WorldSim-Docs/wiki/Player-Interaction-Design)
   - [AI Systems](/SavageVictor/WorldSim-Docs/wiki/AI-Systems)

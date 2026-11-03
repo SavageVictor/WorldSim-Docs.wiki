@@ -13,6 +13,7 @@ Each transcript ships both the verbatim original and an English translation. Bot
 | Date | Transcript | Summary |
 |------|-----------|---------|
 | 2026-10-13 | [WorldSim design meeting — 13 Oct 2026](/SavageVictor/WorldSim-Docs/wiki/Demo-Transcripts-Design-Meeting-13-Oct-2026) | Economy model, decentralised selling and two-tier pricing, starting capital, children/learning, multi-layer goals, skills and ambition, city planning and construction, resources, housing and families |
+| 2026-10-18 | [WorldSim design meeting — 18 Oct 2026](/SavageVictor/WorldSim-Docs/wiki/Demo-Transcripts-Design-Meeting-18-Oct-2026) | Demo scope (1400 village), production lines and items, crafting system, GOAP and "everyone can do everything", skills and traits, Town Hall economy, family plots and housing, families and social structure, player experience |
 
 ---
 
